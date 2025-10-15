@@ -1,3 +1,5 @@
+# nodejs
+=======
 # Event Management API
 
 This is a Node.js API for managing events and user registrations, built with Express and PostgreSQL.
@@ -82,3 +84,7 @@ curl -X POST http://localhost:3000/api/events \
     "location": "Conference Room A",
     "capacity": 100
   }'
+=======
+# nodejs
+assigement
+>>>>>>> dd382d7c9afe060d88a0e881db24d3ce0e7d8794
